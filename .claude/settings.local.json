@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls *)",
+      "Bash(pip3 install *)",
+      "Bash(uv --version)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)",
+      "Bash(uv lock *)",
+      "Bash(make help *)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith log --author=\"Diego\" --oneline --name-only -- src/Property/)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith log --author=\"Diego\" --oneline -- src/Property/)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith log --author=\"Diego\" --oneline)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith log --author=\"Diego\" --oneline --name-only)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith rev-parse --show-toplevel)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad/backend/monolith log --author=\"Diego\" --oneline --name-only -- \"backend/monolith/src/Property/\")",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad log --author=\"Diego\" --oneline --name-only -- \"backend/monolith/src/Property/\")",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad log --author=\"Diego\" --oneline)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad show adecf1b2c8 --stat)",
+      "Bash(git -C /home/diegosuarez/Workspace/Playiad show adecf1b2c8 -- \"backend/monolith/src/Property/property-update-global-transaction.md\")"
+    ]
+  }
+}
